@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>访谈字幕说话人标注</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>访谈字幕说话人标注</h1>
+    <div class="toolbar">
+      <label class="btn">
+        上传片段 JSON
+        <input type="file" id="fileInput" accept=".json,application/json" hidden>
+      </label>
+      <button id="loadSample" class="btn">载入样例</button>
+      <button id="exportBtn" class="btn" disabled>导出结果</button>
+      <span id="sessionInfo" class="muted"></span>
+    </div>
+    <div id="banner" class="banner hidden"></div>
+    <div id="meta" class="meta hidden">
+      <span id="peopleChips"></span>
+      <span id="stats" class="muted"></span>
+    </div>
+  </header>
+
+  <main>
+    <p id="emptyHint" class="muted">
+      上传一场访谈的片段 JSON（每段含起止时间与声纹向量，可附已确认姓名），
+      或点击「载入样例」直接试标。规则：每场最多 6 人 / 300 段，任一时刻最多 3 段同时发声；
+      建议得分 = 与该人已确认片段声纹均值的余弦相似度 − 0.65，只采用正分，可留空。
+    </p>
+    <table id="segTable" class="hidden">
+      <thead>
+        <tr>
+          <th>#</th><th>时间</th><th>字幕文本</th>
+          <th>已确认</th><th>自动建议</th><th>标注 / 改签</th>
+        </tr>
+      </thead>
+      <tbody id="segBody"></tbody>
+    </table>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

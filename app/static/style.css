@@ -1,0 +1,57 @@
+:root {
+  --c1: #2563eb; --c2: #059669; --c3: #d97706;
+  --c4: #dc2626; --c5: #7c3aed; --c6: #0891b2;
+}
+* { box-sizing: border-box; }
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  margin: 0; background: #f6f7f9; color: #1f2329;
+}
+header {
+  position: sticky; top: 0; background: #fff; padding: 12px 20px;
+  border-bottom: 1px solid #e5e7eb; z-index: 10;
+}
+h1 { font-size: 18px; margin: 0 0 10px; }
+.toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.btn {
+  display: inline-block; padding: 6px 14px; border: 1px solid #d0d5dd;
+  border-radius: 6px; background: #fff; cursor: pointer; font-size: 14px;
+}
+.btn:hover { background: #f2f4f7; }
+.muted { color: #6b7280; font-size: 13px; }
+.banner {
+  margin-top: 10px; padding: 8px 12px; border-radius: 6px;
+  background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; font-size: 14px;
+}
+.meta { margin-top: 10px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.hidden { display: none !important; }
+main { padding: 16px 20px 60px; }
+table {
+  width: 100%; border-collapse: collapse; background: #fff;
+  border: 1px solid #e5e7eb; font-size: 14px;
+}
+th, td { padding: 8px 10px; border-bottom: 1px solid #eef0f3; text-align: left; vertical-align: middle; }
+th { background: #f9fafb; font-weight: 600; white-space: nowrap; }
+td.time { white-space: nowrap; font-variant-numeric: tabular-nums; color: #4b5563; }
+td.text { max-width: 360px; }
+.chip {
+  display: inline-block; padding: 2px 10px; border-radius: 999px;
+  color: #fff; font-size: 13px; white-space: nowrap;
+}
+.chip-0 { background: var(--c1); } .chip-1 { background: var(--c2); }
+.chip-2 { background: var(--c3); } .chip-3 { background: var(--c4); }
+.chip-4 { background: var(--c5); } .chip-5 { background: var(--c6); }
+.score { color: #6b7280; font-size: 12px; margin-left: 6px; }
+button.mini {
+  margin-left: 8px; padding: 2px 10px; font-size: 13px;
+  border: 1px solid #d0d5dd; border-radius: 5px; background: #fff; cursor: pointer;
+}
+button.mini:hover { background: #f2f4f7; }
+button.mini.danger { color: #b91c1c; }
+.row-confirmed { background: #f0f7ff; }
+select, input[type="text"] {
+  padding: 4px 6px; border: 1px solid #d0d5dd; border-radius: 5px; font-size: 13px;
+}
+input[type="text"] { width: 90px; }
+.edit-cell { white-space: nowrap; }
+.edit-cell > * { margin-right: 6px; }
